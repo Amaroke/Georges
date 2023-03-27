@@ -7,7 +7,7 @@ import numpy as np
 
 
 def count_word_in_OCR(searched_word):
-    ocr_directory = os.path.join("datas", "OCR")
+    ocr_directory = os.path.join("../datas", "OCR")
     nb_words = [0] * 51
     nb_words_real = [0] * 10000
     total_occurrences = 0
